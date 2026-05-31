@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کیارش خوشی | توسعه‌دهنده حرفه‌ای وب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="assets/user-profile.png" alt="کیارش خوشی">
+                    <span data-i18n="hero_title">کیارش خوشی</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="active" data-i18n="nav_home">خانه</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">درباره من</a></li>
+                    <li><a href="portfolio.html" data-i18n="nav_portfolio">نمونه کارها</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">تماس با من</a></li>
+                    <li><button class="darkmode-toggle" id="darkmode-toggle">🌙</button></li>
+                    <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()">🇬🇧 EN</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- بخش هیرو بزرگ -->
+        <section class="hero">
+            <div class="particles" id="particles"></div>
+            <div class="container hero-content">
+                <h1><span data-i18n="hero_title">کیارش خوشی</span></h1>
+                <p id="typing-text" style="font-size: 1.8rem; font-weight: 500;"></p>
+                <p style="font-size: 1.2rem; max-width: 600px; margin: 20px auto;" data-i18n="hero_desc">
+                    با ۱۰ سال تجربه در توسعه وب، آماده همکاری برای پروژه‌های شما هستم.
+                </p>
+                <div class="btn-group">
+                    <a href="portfolio.html" class="btn btn-primary" data-i18n="btn_portfolio">مشاهده نمونه کارها</a>
+                    <a href="contact.html" class="btn btn-outline" data-i18n="btn_contact">ارتباط با من</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- بخش آمار -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label" data-i18n="stats_experience">سال تجربه</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="85">0</div>
+                        <div class="stat-label" data-i18n="stats_projects">پروژه موفق</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label" data-i18n="stats_clients">مشتری راضی</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label" data-i18n="stats_support">ساعت پشتیبانی</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- بخش مهارت‌ها -->
+        <section class="skills-section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="skills_title">چی کارا بلدم؟</h2>
+                <div class="skills-grid">
+                    <div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_html">HTML5 & CSS3</span><span>95%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_js">JavaScript</span><span>90%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_react">React.js</span><span>85%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_dotnet">.NET / C#</span><span>88%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_uiux">UI/UX Design</span><span>82%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="82%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span data-i18n="skill_db">Database</span><span>80%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 data-i18n="hero_title">کیارش خوشی</h3>
+                    <p data-i18n="hero_desc">با ۱۰ سال تجربه در توسعه وب، آماده همکاری برای پروژه‌های شما هستم.</p>
+                </div>
+                <div>
+                    <h3 data-i18n="footer_quick_links">لینک‌های سریع</h3>
+                    <p><a href="index.html" style="color: white; text-decoration: none;" data-i18n="nav_home">خانه</a></p>
+                    <p><a href="about.html" style="color: white; text-decoration: none;" data-i18n="nav_about">درباره من</a></p>
+                    <p><a href="portfolio.html" style="color: white; text-decoration: none;" data-i18n="nav_portfolio">نمونه کارها</a></p>
+                </div>
+                <div>
+                    <h3 data-i18n="footer_social">شبکه‌های اجتماعی</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span data-i18n="hero_title">کیارش خوشی</span> - <span data-i18n="footer_copyright">تمام حقوق محفوظ است</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

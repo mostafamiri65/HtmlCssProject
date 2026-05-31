@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درباره من - کیارش خوشی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><img src="assets/user-profile.png"><span data-i18n="hero_title">کیارش خوشی</span></div>
+                <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">خانه</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">درباره من</a></li>
+                    <li><a href="portfolio.html" data-i18n="nav_portfolio">نمونه کارها</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">تماس با من</a></li>
+                    <li><button class="darkmode-toggle" id="darkmode-toggle">🌙</button></li>
+                    <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()">🇬🇧 EN</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <div class="container">
+            <h1 class="section-title" data-i18n="about_title">درباره من</h1>
+            <div class="contact-wrapper" style="grid-template-columns: 1fr;">
+                <div>
+                    <p style="font-size: 1.2rem; margin-bottom: 20px;" data-i18n="about_desc1">سلام! من کیارش خوشی هستم، توسعه‌دهنده وب با 10 سال تجربه.</p>
+                    <p style="margin-bottom: 20px;" data-i18n="about_desc2">علاقه زیادی به ساخت وب‌سایت‌های سریع، زیبا و کاربرپسند دارم. همیشه دنبال چالش‌های جدید و یادگیری تکنولوژی‌های روز هستم.</p>
+                    
+                    <h2 style="margin: 30px 0 15px;" data-i18n="skills_title_about">مهارت‌های تخصصی:</h2>
+                    <div class="skills">
+                        <span class="skill" data-i18n="skill_html">HTML5 & CSS3</span>
+                        <span class="skill" data-i18n="skill_js">JavaScript</span>
+                        <span class="skill" data-i18n="skill_react">React.js</span>
+                        <span class="skill" data-i18n="skill_dotnet">.NET / C#</span>
+                        <span class="skill" data-i18n="skill_uiux">UI/UX Design</span>
+                        <span class="skill" data-i18n="skill_db">Database</span>
+                    </div>
+
+                    <h2 style="margin: 30px 0 15px;" data-i18n="experience_title">تجربه کاری:</h2>
+                    <ul style="margin-right: 20px; line-height: 2;">
+                        <li data-i18n="exp1">🔹 توسعه‌دهنده ارشد فرانت‌اند - شرکت فناوری نوین (۱۴۰۲ تا کنون)</li>
+                        <li data-i18n="exp2">🔹 طراح رابط کاربری - استودیو خلاق آریا (۱۴۰۰ تا ۱۴۰۲)</li>
+                        <li data-i18n="exp3">🔹 فریلنسر حرفه‌ای وب (۱۳۹۵ تا ۱۴۰۰)</li>
+                    </ul>
+
+                    <h2 style="margin: 30px 0 15px;" data-i18n="education_title">تحصیلات:</h2>
+                    <ul style="margin-right: 20px; line-height: 2;">
+                        <li data-i18n="edu1">🎓 کارشناسی ارشد مهندسی کامپیوتر - دانشگاه صنعتی شریف</li>
+                        <li data-i18n="edu2">🎓 کارشناسی مهندسی نرم‌افزار - دانشگاه تهران</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span data-i18n="hero_title">کیارش خوشی</span> - <span data-i18n="footer_copyright">تمام حقوق محفوظ است</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

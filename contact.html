@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با من - کیارش خوشی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><img src="assets/user-profile.png"><span data-i18n="hero_title">کیارش خوشی</span></div>
+                <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">خانه</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">درباره من</a></li>
+                    <li><a href="portfolio.html" data-i18n="nav_portfolio">نمونه کارها</a></li>
+                    <li><a href="contact.html" class="active" data-i18n="nav_contact">تماس با من</a></li>
+                    <li><button class="darkmode-toggle" id="darkmode-toggle">🌙</button></li>
+                    <li><button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()">🇬🇧 EN</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <div class="container">
+            <h1 class="section-title" data-i18n="contact_title">ارتباط با من</h1>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div><strong data-i18n="contact_email">ایمیل</strong><br>kiarash.khoshi121@gmail.com</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div><strong data-i18n="contact_phone">تلفن</strong><br>0912 808 6599</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div><strong data-i18n="contact_location">موقعیت</strong><br>Tehran, Iran</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div><strong data-i18n="contact_social">شبکه‌های اجتماعی</strong><br>@kiarashkhoshi</div>
+                    </div>
+                </div>
+                <div>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" data-i18n="form_name" placeholder="نام و نام خانوادگی" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" data-i18n="form_email" placeholder="آدرس ایمیل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" data-i18n="form_subject" placeholder="موضوع پیام">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" id="message" data-i18n="form_message" placeholder="پیام شما..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-i18n="form_submit">📨 ارسال پیام</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span data-i18n="hero_title">کیارش خوشی</span> - <span data-i18n="footer_copyright">تمام حقوق محفوظ است</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // فرم تماس با پیام دو زبانه
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const successMsg = currentLang === 'fa' ? '🎉 پیام شما با موفقیت ارسال شد! به زودی با شما تماس می‌گیرم.' : '🎉 Your message has been sent successfully! I\'ll get back to you soon.';
+                alert(successMsg);
+                this.reset();
+            });
+        }
+    </script>
+</body>
+</html>
